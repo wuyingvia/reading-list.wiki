@@ -8,3 +8,5 @@ https://slideslive.com/38960266
 Don't Just Blame Over-parametrization for Over-confidence: Theoretical Analysis of Calibration in Binary Classification
 
 https://slideslive.com/s/yu-bai-27970
+
+Soft Calibration Objectives for Neural Networks
