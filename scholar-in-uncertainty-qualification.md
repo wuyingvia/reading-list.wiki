@@ -4,3 +4,7 @@
 ### Yu Bai
 * https://yubai.org/
 * Stanford University
+
+### Dustin Tran
+* http://dustintran.com/
+* Google Brain
