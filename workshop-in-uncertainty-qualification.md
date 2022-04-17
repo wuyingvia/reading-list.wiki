@@ -14,3 +14,6 @@ Practical Uncertainty Estimation and Out-of-Distribution Robustness in Deep Lear
 ## link
 https://nips.cc/Conferences/2020/ScheduleMultitrack?event=16649
 
+# NeurIPS 2020
+ ##Tutorials
+ ##Practical Uncertainty Estimation & Out-of-Distribution Robustness in Deep Learning
