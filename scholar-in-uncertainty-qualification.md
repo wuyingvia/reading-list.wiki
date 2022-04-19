@@ -16,5 +16,9 @@
 ### Javier Antorán
 * https://javierantoran.github.io/about/
 * span probabilistic modelling
+
+### Anastasios Nikolas Angelopoulos
+* Youtube https://www.youtube.com/channel/UC9w00ND_57u7hlhZ2fq1k6A/featured
+* https://people.eecs.berkeley.edu/~angelopoulos/publications/
 * University of Cambridge
 
